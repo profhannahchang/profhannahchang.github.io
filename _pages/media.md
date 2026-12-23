@@ -59,6 +59,10 @@ nav_order: 4
 
 ### Television Programs
 
+- **Fans Who Buy Concert Tickets from Resale Market Must Understand Risks Involved: Analysts** — *CNA Singapore Tonight*, Dec. 8, 2026.
+
+- **Live Nation Voids BTS Tickets in Singapore over Scalping, Puts Them Back on Sale via Ticketmaster** — *Channel 5 News Tonight*, Dec. 8, 2026.
+
 - **Phenomenon of Emotion Economy** — *Channel 8 Focus Analysis*, Jan. 1, 2026.
 
 - **Online Scams and Trading Cards** — *Channel 8 Hello Singapore*, Jun. 11, 2025.
@@ -176,6 +180,10 @@ nav_order: 4
 ---
 
 ### Newspaper & Online Articles
+
+- **CNA Explains: BTS Resale Tickets Voided - Is Scalping Legal and What Can Affected Buyers Do?** — *CNA Online*, Dec. 10, 2026. [(read)](https://www.channelnewsasia.com/singapore/cna-explains-bts-resale-tickets-voided-scalping-legal-buyers-6666791)
+
+- **Some BTS Concert Tickets Voided and Resold, Experts Warn of Risks in Buying from Secondary Channels** — *8 World Online*, Dec. 9, 2026. [(read)](https://www.8world.com/singapore/bts-ticketing-and-scalping-3365156)
 
 - **Dyson's $699 Toothbrush Sees Strong Demand in Singapore, as Users Worldwide Report Device Issues** — *ST Online*, Sep. 17, 2026. [(read)](https://www.straitstimes.com/singapore/dysons-699-toothbrush-sees-strong-demand-in-singapore-as-users-worldwide-report-device-issues)
 
