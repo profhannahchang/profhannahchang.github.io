@@ -59,9 +59,9 @@ nav_order: 4
 
 ### Television Programs
 
-- **Fans Who Buy Concert Tickets from Resale Market Must Understand Risks Involved: Analysts** — *CNA Singapore Tonight*, Dec. 8, 2026.
+- **Fans Who Buy Concert Tickets from Resale Market Must Understand Risks Involved: Analysts** — *CNA Singapore Tonight*, Dec. 8, 2026. <a class="media-embed-toggle" data-embed="video" data-src="/assets/video/media/2026-12-08-cna-singapore-tonight-concert-ticket-resale.mp4" style="cursor:pointer;color:var(--global-theme-color);font-size:0.85em;">[&#9654; play]</a>
 
-- **Live Nation Voids BTS Tickets in Singapore over Scalping, Puts Them Back on Sale via Ticketmaster** — *Channel 5 News Tonight*, Dec. 8, 2026.
+- **Live Nation Voids BTS Tickets in Singapore over Scalping, Puts Them Back on Sale via Ticketmaster** — *Channel 5 News Tonight*, Dec. 8, 2026. <a class="media-embed-toggle" data-embed="video" data-src="/assets/video/media/2026-12-08-channel-5-news-tonight-bts-tickets.mp4" style="cursor:pointer;color:var(--global-theme-color);font-size:0.85em;">[&#9654; play]</a>
 
 - **Phenomenon of Emotion Economy** — *Channel 8 Focus Analysis*, Jan. 1, 2026.
 
@@ -184,6 +184,8 @@ nav_order: 4
 - **CNA Explains: BTS Resale Tickets Voided - Is Scalping Legal and What Can Affected Buyers Do?** — *CNA Online*, Dec. 10, 2026. [(read)](https://www.channelnewsasia.com/singapore/cna-explains-bts-resale-tickets-voided-scalping-legal-buyers-6666791)
 
 - **Some BTS Concert Tickets Voided and Resold, Experts Warn of Risks in Buying from Secondary Channels** — *8 World Online*, Dec. 9, 2026. [(read)](https://www.8world.com/singapore/bts-ticketing-and-scalping-3365156)
+
+- **Buying Toys with Grown-Up Money** — *The Business Times*, Oct. 8, 2026.
 
 - **Dyson's $699 Toothbrush Sees Strong Demand in Singapore, as Users Worldwide Report Device Issues** — *ST Online*, Sep. 17, 2026. [(read)](https://www.straitstimes.com/singapore/dysons-699-toothbrush-sees-strong-demand-in-singapore-as-users-worldwide-report-device-issues)
 
@@ -485,7 +487,10 @@ function toggleEmbed(e) {
   var li = this.closest('li');
   var existing = li.querySelector('.media-embed-player');
   if (existing) {
-    existing.style.display = existing.style.display === 'none' ? 'block' : 'none';
+    var hide = existing.style.display !== 'none';
+    existing.style.display = hide ? 'none' : 'block';
+    var playing = existing.querySelector('audio, video');
+    if (hide && playing) playing.pause();
     return;
   }
   var div = document.createElement('div');
@@ -497,6 +502,16 @@ function toggleEmbed(e) {
     audio.style.width = '100%';
     audio.src = this.dataset.src;
     div.appendChild(audio);
+  } else if (this.dataset.embed === 'video') {
+    var video = document.createElement('video');
+    video.controls = true;
+    video.preload = 'metadata';
+    video.setAttribute('playsinline', '');
+    video.style.width = '100%';
+    video.style.maxWidth = '720px';
+    video.style.borderRadius = '8px';
+    video.src = this.dataset.src;
+    div.appendChild(video);
   } else {
     var iframe = document.createElement('iframe');
     iframe.width = '100%';
@@ -509,5 +524,10 @@ function toggleEmbed(e) {
     div.appendChild(iframe);
   }
   li.appendChild(div);
+  var started = div.querySelector('video');
+  if (started) {
+    var attempt = started.play();
+    if (attempt && attempt.catch) attempt.catch(function() {});
+  }
 }
 </script>
