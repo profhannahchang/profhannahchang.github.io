@@ -181,6 +181,8 @@ nav_order: 4
 
 ### Newspaper & Online Articles
 
+- **As Singapore’s Orchard Road Lights Up Christmas, Can It Remain a Shopping Haven?** — *South China Morning Post*, Dec. 25, 2026. [(read)](https://www.scmp.com/week-asia/lifestyle-culture/article/3379289/singapores-orchard-road-lights-christmas-can-it-remain-shopping-haven)
+
 - **CNA Explains: BTS Resale Tickets Voided - Is Scalping Legal and What Can Affected Buyers Do?** — *CNA Online*, Dec. 10, 2026. [(read)](https://www.channelnewsasia.com/singapore/cna-explains-bts-resale-tickets-voided-scalping-legal-buyers-6666791)
 
 - **Some BTS Concert Tickets Voided and Resold, Experts Warn of Risks in Buying from Secondary Channels** — *8 World Online*, Dec. 9, 2026. [(read)](https://www.8world.com/singapore/bts-ticketing-and-scalping-3365156)
