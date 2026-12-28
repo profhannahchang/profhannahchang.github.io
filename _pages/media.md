@@ -65,6 +65,8 @@ nav_order: 4
 
 - **Phenomenon of Emotion Economy** — *Channel 8 Focus Analysis*, Jan. 1, 2026.
 
+- **Why Young People Love Retro** — *Channel 8 Frontline* (前线追踪, in Mandarin), Sep. 12, 2025.
+
 - **Online Scams and Trading Cards** — *Channel 8 Hello Singapore*, Jun. 11, 2025.
 
 - **Second-Hand Market** — *Channel 8 Hello Singapore*, May 26, 2025.
