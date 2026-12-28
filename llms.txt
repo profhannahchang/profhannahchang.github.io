@@ -20,6 +20,7 @@ Consumer behavior, affect and emotion in decision making, voice technology, AI a
 
 ## Journal Publications
 
+- Mukherjee, Chang, & Gupta (2026). "Behavioral Research Through Interpretable, Dimensionality-Reduced Generative AI Embeddings (BRIDGE): A Method to Incorporate Many Real-World Stimuli in Consumer Experiments." *Journal of Marketing Research*. Published online September 6, 2026. https://doi.org/10.1177/00222437261484068
 - Lin, Keinan, Chang, & Lehmann (2026). "The Robin Hood Effect in Transgressions Against Firms: How Political Ideology Shapes Consumer Justifications." *Journal of Consumer Research*, 52(6), 1102-1125. https://ink.library.smu.edu.sg/lkcsb_research/7773/
 - Fisar et al. (2024). "Reproducibility in Management Science." *Management Science*, 70(3), 1343-1356. https://ink.library.smu.edu.sg/lkcsb_research/7441/
 - Chang, Mukherjee, & Chattopadhyay (2023). "More Voices Persuade: The Attentional Benefits of Voice Numerosity." *Journal of Marketing Research*, 60(4), 687-706. https://ink.library.smu.edu.sg/lkcsb_research/7093/
@@ -38,7 +39,7 @@ Consumer behavior, affect and emotion in decision making, voice technology, AI a
 
 ## Case Studies
 
-- Mukherjee, Chang, & Wibowo (2025). "Managing the Personalization Paradox: Lessons from Spotify's AI DJ." *Journal of Information Technology Teaching Cases*. Forthcoming.
+- Mukherjee, Chang, & Wibowo (2025). "Managing the Personalization Paradox: Lessons from Spotify's AI DJ." *Journal of Information Technology Teaching Cases*. https://ink.library.smu.edu.sg/lkcsb_research/7801/
 - Chang et al. (2022). "Marriott International---Deploying AI Across Hotel Brands in Singapore." SMU Case (SMU-22-0016). https://hbsp.harvard.edu/product/SMU070-PDF-ENG
 - Lee, Chang, & Mukherjee (2020). "Funding Societies: Using Fintech to Support Small Businesses in Singapore." SMU Case (SMU-20-0006). https://ink.library.smu.edu.sg/cases_coll_all/304/
 - Merrill, Chang, Liang, Yang, & Wong (2019). "Growing a Global Forest: Ant Financial, Alipay, and the Ant Forest." SMU Case (SMU-19-0019).
@@ -47,8 +48,10 @@ Consumer behavior, affect and emotion in decision making, voice technology, AI a
 
 ## Practitioner Publications
 
-- Mukherjee & Chang (2025). "Fluid Agency in AI Systems: A Case for Functional Equivalence in Copyright, Patent, and Tort." *The Washington Journal of Law, Technology & Arts*. Forthcoming. https://ink.library.smu.edu.sg/lkcsb_research/7801/
-- Mukherjee & Chang (2025). "Copyright Laundering Through the AI Ouroboros: Adapting the 'Fruit of the Poisonous Tree' Doctrine to Recursive AI Training." *The Rutgers Computer and Technology Law Journal*. Forthcoming. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5256625
+- Mukherjee & Chang (2026). "Private Again: Artificial Intelligence Agents Restore Anonymity—Foreclosing Discrimination and Its Proof." *Stetson Law Review Forum*, 10(1), 1-14.
+- Mukherjee & Chang (2026). "Operational Agency: A Permeable Legal Fiction for Tracing Culpability in AI Systems." *SMU Science and Technology Law Review* (Southern Methodist University), 29(1), 163-231.
+- Mukherjee & Chang (2026). "Fluid Agency in AI Systems: A Case for Functional Equivalence in Copyright, Patent, and Tort." *The Washington Journal of Law, Technology & Arts*, 21(1), 1-32. https://ink.library.smu.edu.sg/lkcsb_research/7802/
+- Mukherjee & Chang (2025). "Copyright Laundering Through the AI Ouroboros: Adapting the 'Fruit of the Poisonous Tree' Doctrine to Recursive AI Training." *The Rutgers Computer and Technology Law Journal*, 52, 61-112. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5256625
 - Mukherjee & Chang (2023). "Managing the Creative Frontier of Generative AI: The Novelty-Usefulness Tradeoff." *California Management Review Insights*, 1-13.
 - Chang, Mukherjee, & Chattopadhyay (2023). "Boosting Persuasion: The Attention Benefits of Multiple Narrating Voices." *California Management Review Insights*, 1-9. https://ink.library.smu.edu.sg/lkcsb_research/7172/
 
