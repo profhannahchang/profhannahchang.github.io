@@ -87,7 +87,7 @@ nav_order: 4
 
 - **Year-End Shopping Season** — *Channel 8 Hello Singapore*, Nov. 28, 2022.
 
-- **How Much Protein Do We Really Need?** — *Talking Points* (S1E15), Aug. 11, 2022.
+- **How Much Protein Do We Really Need?** — *Talking Point* (S1E15), Aug. 11, 2022.
 
 - **The Practice of Daigou** — *Channel 8 Hello Singapore*, Jul. 21, 2022.
 
@@ -105,7 +105,7 @@ nav_order: 4
 
 - **Singapore Craft Maker and New Retail Channel** — *Channel 8 News Tonight* (in Mandarin), Dec. 30, 2018. Also featured on *Channel 8 News* and *Channel U News Tonight* (in English).
 
-- **Differential-Pricing Strategies in Retail** — *Channel 5 Talking Points*, Aug. 30, 2018.
+- **Differential-Pricing Strategies in Retail** — *Channel 5 Talking Point*, Aug. 30, 2018.
 
 - **New Technology and Retail Channel** — *Channel 8 News Tonight* (in Mandarin), May 13, 2018. Also featured on *Channel U News Tonight*.
 
@@ -133,7 +133,7 @@ nav_order: 4
 
 - **Mobile Payment Market in Singapore and Southeast Asia** — *Channel 8 Hello Singapore* (in Mandarin), Jul. 14, 2016.
 
-- **Retail Landscape in Singapore and Southeast Asia** — *Channel 5 Talking Points*, Jun. 30, 2016.
+- **Retail Landscape in Singapore and Southeast Asia** — *Channel 5 Talking Point*, Jun. 30, 2016.
 
 - **Opening of Shanghai Disneyland and Consumer Behavior** — *Channel NewsAsia First Look Asia*, Jun. 16, 2016.
 
