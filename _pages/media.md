@@ -225,7 +225,7 @@ nav_order: 4
 
 - **Can Labubu and Pop Mart Toys Make You Rich?** — *The Business Times*, Jan. 30, 2025.
 
-- **Singapore Retailers See Another Tough Year as Consumers Shop Overseas** — *The Straits Times*, Jan. 10, 2025.
+- **Singapore Retailers See Another Tough Year as Consumers Shop Overseas** — *The Business Times*, Jan. 10, 2025.
 
 - **The Convenience and the Curse of Online Shopping: How E-Commerce Is Fuelling Addiction, Wastage** — *CNA Online*, Dec. 27, 2024.
 
